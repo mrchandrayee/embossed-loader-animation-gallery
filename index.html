@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dce3ed">
+  <title>Embossed Loader Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <div class="eyebrow">CSS ANIMATION COLLECTION</div>
+      <h1>Embossed Loader Animation</h1>
+      <p>Soft neumorphic surfaces, subtle shadows, and five animated loader concepts.</p>
+    </header>
+
+    <section class="loader-grid" aria-label="Loader animation gallery">
+      <article class="loader-card">
+        <div class="card-heading"><span>01</span><h2>The Chaser Track</h2></div>
+        <div class="preview"><div class="chaser"><i></i></div></div>
+        <div class="code-heading"><span>CSS</span><button class="copy-button" data-copy="chaserCode">Copy code</button></div>
+        <pre><code id="chaserCode">.chaser {
+  width: 42px; height: 42px;
+  border: 5px solid #dce3ed;
+  border-radius: 50%;
+  border-top-color: #aab8cc;
+  box-shadow: 5px 5px 10px #b8c1ce,
+    -5px -5px 10px #fff;
+  animation: chase .9s linear infinite;
+}
+@keyframes chase { to { transform: rotate(360deg); } }</code></pre>
+      </article>
+
+      <article class="loader-card">
+        <div class="card-heading"><span>02</span><h2>The Morphing Droplet</h2></div>
+        <div class="preview"><div class="droplet"></div></div>
+        <div class="code-heading"><span>CSS</span><button class="copy-button" data-copy="dropletCode">Copy code</button></div>
+        <pre><code id="dropletCode">.droplet {
+  width: 42px; height: 42px;
+  border-radius: 42% 58% 58% 42%;
+  background: #dce3ed;
+  box-shadow: 6px 6px 12px #b8c1ce,
+    -6px -6px 12px #fff,
+    inset 3px 3px 7px #c0c9d6,
+    inset -3px -3px 7px #fff;
+  animation: morph 2.4s ease-in-out infinite;
+}
+@keyframes morph {
+  50% { border-radius: 58% 42% 38% 62%; transform: rotate(180deg) scale(.88); }
+  to { transform: rotate(360deg); }
+}</code></pre>
+      </article>
+
+      <article class="loader-card">
+        <div class="card-heading"><span>03</span><h2>The Hydraulic Press Wave</h2></div>
+        <div class="preview"><div class="press-wave"><i></i><i></i><i></i></div></div>
+        <div class="code-heading"><span>CSS</span><button class="copy-button" data-copy="waveCode">Copy code</button></div>
+        <pre><code id="waveCode">.press-wave { display: flex; gap: 9px; }
+.press-wave i {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: #dce3ed;
+  box-shadow: 3px 3px 6px #b8c1ce,
+    -3px -3px 6px #fff;
+  animation: press .9s ease-in-out infinite;
+}
+.press-wave i:nth-child(2) { animation-delay: .15s; }
+.press-wave i:nth-child(3) { animation-delay: .3s; }
+@keyframes press {
+  50% { transform: translateY(-10px) scale(.82); }
+}</code></pre>
+      </article>
+
+      <article class="loader-card">
+        <div class="card-heading"><span>04</span><h2>The Accent Ping</h2></div>
+        <div class="preview"><div class="ping"><i></i></div></div>
+        <div class="code-heading"><span>CSS</span><button class="copy-button" data-copy="pingCode">Copy code</button></div>
+        <pre><code id="pingCode">.ping {
+  width: 42px; height: 42px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  box-shadow: 5px 5px 10px #b8c1ce,
+    -5px -5px 10px #fff;
+}
+.ping i {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: #657cff;
+  box-shadow: 0 0 8px #657cff;
+  animation: ping 1.3s ease-out infinite;
+}
+@keyframes ping {
+  70% { box-shadow: 0 0 0 13px rgba(101,124,255,0); }
+  100% { box-shadow: 0 0 0 0 rgba(101,124,255,0); }
+}</code></pre>
+      </article>
+
+      <article class="loader-card">
+        <div class="card-heading"><span>05</span><h2>The Metallic Angle Dial</h2></div>
+        <div class="preview"><div class="angle-dial"><i></i></div></div>
+        <div class="code-heading"><span>CSS</span><button class="copy-button" data-copy="dialCode">Copy code</button></div>
+        <pre><code id="dialCode">.angle-dial {
+  width: 46px; height: 46px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(#aab6c8, #fff, #aab6c8, #e9eef5, #9daabd);
+  box-shadow: 5px 5px 10px #b8c1ce,
+    -5px -5px 10px #fff;
+  animation: dial 1.8s linear infinite;
+}
+.angle-dial i {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: #dce3ed;
+  box-shadow: inset 3px 3px 6px #b8c1ce,
+    inset -3px -3px 6px #fff;
+}
+@keyframes dial { to { transform: rotate(360deg); } }</code></pre>
+      </article>
+    </section>
+    <footer>Built with pure HTML, CSS and JavaScript · No dependencies</footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
